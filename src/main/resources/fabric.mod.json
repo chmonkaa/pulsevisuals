@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisuals",
+  "version": "${version}",
+  "name": "Pulse Visuals",
+  "description": "Client-side visual / HUD / QoL mod: 50+ fully configurable modules, glass GUI, HUD editor, themes and config profiles. Purely presentation - no packet changes.",
+  "authors": ["Pulse Visuals Project"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pulse.PulseClient"],
+    "modmenu": ["dev.pulse.ModMenuIntegration"]
+  },
+  "mixins": ["pulsevisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "custom": {
+    "modmenu": { "badges": ["client"] }
+  }
+}

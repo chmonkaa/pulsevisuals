@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.pulse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BeaconRendererMixin",
+    "BossBarHudAccessor",
+    "BossBarHudMixin",
+    "CameraAccessor",
+    "CameraMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientWorldMixin",
+    "EntityMixin",
+    "EntityRendererMixin",
+    "GameRendererMixin",
+    "HandledScreenAccessor",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "LivingEntityMixin",
+    "MouseMixin",
+    "OverlayTextureAccessor",
+    "ParticleManagerMixin",
+    "SimpleOptionAccessor",
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
