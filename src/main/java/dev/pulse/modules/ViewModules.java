@@ -334,7 +334,7 @@ public final class ViewModules {
 
         @Override public void onOverlay(DrawContext c, float td) {
             var m = Pulse.mc;
-            if (m.player == null || m.options.hudHidden || m.interactionManager != null && m.interactionManager.getCurrentGameMode().isSpectator()) return;
+            if (m.player == null || m.options.hudHidden || m.player.isSpectator()) return;
             int sel = m.player.getInventory().getSelectedSlot();
             float S = slot.f(), G = gap.f(), W = 9 * S + 8 * G + 8, H = S + 8;
             int sw = m.getWindow().getScaledWidth(), sh = m.getWindow().getScaledHeight();
