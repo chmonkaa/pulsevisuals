@@ -1,7 +1,7 @@
 package dev.pulse.util;
 
 import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderContext;
-import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.render.RenderLayers;
 import net.minecraft.client.render.VertexConsumer;
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.util.math.MatrixStack;
@@ -26,7 +26,7 @@ public final class WorldRender {
             VertexConsumerProvider vp = ctx.consumers();
             if (ms == null || vp == null) return false;
             mat = ms.peek().getPositionMatrix();
-            vc = vp.getBuffer(RenderLayer.getDebugQuads());
+            vc = vp.getBuffer(RenderLayers.debugQuads());
             Proj.update();
             active = true;
         } catch (Throwable t) { active = false; }
